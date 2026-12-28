@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Games Lab — Games, engines and bots</title>
+  <meta name="description" content="Explore Diego Amicabile’s open-source game projects. Play Geoclick, a map quiz covering 87 countries, in your browser.">
+  <link rel="icon" href="lab.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="./"><img src="lab.svg" alt="" width="40" height="40">Open Games Lab</a>
+    <nav>
+      <button onclick="document.querySelector('dialog').showModal()">About</button>
+      <a href="https://github.com/opengameslab">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.1.8-.25.8-.56v-2.16c-3.24.7-3.92-1.37-3.92-1.37-.53-1.34-1.29-1.69-1.29-1.69-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.41-1.27.74-1.56-2.58-.29-5.3-1.29-5.3-5.74 0-1.27.46-2.31 1.2-3.12-.12-.29-.52-1.48.12-3.08 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.84 0c2.22-1.5 3.2-1.19 3.2-1.19.64 1.6.24 2.79.12 3.08.74.81 1.2 1.85 1.2 3.12 0 4.46-2.72 5.45-5.31 5.74.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7"/></svg>GitHub ↗</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Play. Tinker. <span>Repeat.</span></h1>
+    <p class="intro">A personal collection of open-source games, engines and bots.</p>
+    <article>
+      <img class="art" src="globe.png" alt="Pixel art of Earth with a red map pin above green hills" width="704" height="512">
+      <div class="info">
+        <div class="label"><i></i> Project 01 <b>/</b> Geography</div>
+        <h2>Geoclick</h2>
+        <p>Can you find Tuscany on a blank map? Take a guided tour, then put your memory to the test across 243 maps in 87 countries.</p>
+        <div class="actions">
+          <a class="play" href="https://opengameslab.github.io/Geoclick2027/"><svg aria-hidden="true" viewBox="0 0 16 16"><path fill="currentColor" d="M3 1v14l12-7Z"/></svg>Play now</a>
+          <a class="code" href="https://github.com/opengameslab/Geoclick2027"><svg aria-hidden="true" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" fill="none" d="m7 6-6 6 6 6M17 6l6 6-6 6M14 3l-4 18"/></svg>Source code</a>
+        </div>
+        <a class="download" href="https://github.com/opengameslab/Geoclick2027/releases/latest">Download for Windows or Android ↓</a>
+      </div>
+    </article>
+  </main>
+  <footer><small>© Open Games Lab</small><a href="https://github.com/orgs/opengameslab/repositories">All repositories ↗</a></footer>
+  <dialog aria-labelledby="about">
+    <form method="dialog"><button aria-label="Close">×</button></form>
+    <img width="44" src="lab.svg" alt="">
+    <h2 id="about">About the lab</h2>
+    <p>I’m Diego Amicabile. Open Games Lab is where I share games I build, changes I make to old favorites, and experiments in teaching bots to play.</p>
+    <p>First up is Geoclick. You can play in your browser without an account. Your progress stays on this device.</p>
+    <a href="https://github.com/opengameslab/geoclick2027-web">Explore the Geoclick website source ↗</a>
+  </dialog>
+</body>
+</html>
