@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
-  <title>Open Games Lab</title>
-  <path fill="#081d49" d="M10 5h12v1h1v3h-2v5h1v1h1v1h1v1h1v1h1v1h1v1h1v1h1v2h1v6h-1v1h-1v1h-8v-1h-1v-1h-6v1h-1v1H4v-1H3v-1H2v-6h1v-2h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1V9H9V6h1Z"/>
-  <path fill="#fff" d="M11 7h10v1H11zm2 3h6v5h1v1h1v1h1v1h1v1h1v4H8v-4h1v-1h1v-1h1v-1h1v-1h1Z"/>
-  <path fill="#184fff" d="M4 23h1v-2h1v-1h1v-1h2v-1h4v1h3v1h2v-1h3v-1h2v1h2v1h1v1h1v2h1v5h-1v1h-6v-1h-1v-1h-8v1h-1v1H5v-1H4Z"/>
-  <path fill="#fff" d="M9 21h2v2h2v2h-2v2H9v-2H7v-2h2Z"/>
-  <path fill="#ffda18" d="M22 21h3v3h-3zm-4 3h3v3h-3Z"/>
-  <path fill="#00d9bb" d="M18 0h3v3h-3zm-4 2h2v2h-2zm2 9h2v2h-2zm-2 3h2v2h-2Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 20" shape-rendering="crispEdges">
+  <title>Open Games Lab controller bot</title>
+  <path fill="#05072c" d="M6 0H46V1H48V3H49V5H51V7H52V16H51V18H49V20H41V19H40V17H12V19H11V20H3V18H1V16H0V7H1V5H3V3H4V1H6Z"/>
+  <path fill="#093bff" d="M7 1H45V2H47V4H48V6H50V8H51V15H50V17H48V19H42V18H41V15H11V18H10V19H4V17H2V15H1V8H2V6H4V4H5V2H7Z"/>
+  <path fill="#05072c" d="M15 3H37V4H38V5H39V12H38V13H37V14H15V13H14V12H13V5H14V4H15Z M6 5H10V7H12V11H10V13H6V11H4V7H6Z M44 5H48V9H44V13H40V9H44Z"/>
+  <path fill="#00efda" d="M18 5H21V6H22V7H23V10H22V11H18V10H17V9H16V7H17V6H18Z M31 5H34V6H35V7H36V9H35V10H34V11H30V10H29V7H30V6H31Z M24 10H25V11H27V10H28V11H27V12H25V11H24Z"/>
+  <path fill="#fff" d="M7 6H9V8H11V10H9V12H7V10H5V8H7Z M18 6h2v2h-2Z M30 6h2v2h-2Z"/>
+  <path fill="#ffda00" d="M44.5 5.5h3v3h-3Z M40.5 9.5h3v3h-3Z"/>
 </svg>
