@@ -328,7 +328,7 @@ article + article {
   text-underline-offset: 3px;
 }
 @media (max-width: 440px) {
-  header:has(a[href="../../#openic2"]) nav a:last-child {
+  header:has(a[href^="../../#"]) nav a:last-child {
     display: none;
   }
 }
