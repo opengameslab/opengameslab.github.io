@@ -309,10 +309,12 @@ article + article {
   margin-top: 36px;
 }
 .story p,
-.story ol {
+.story ol,
+.story ul {
   margin: 0 0 20px;
 }
-.story ol {
+.story ol,
+.story ul {
   color: #4b546b;
   font-size: 18px;
   line-height: 1.6;
@@ -331,4 +333,11 @@ article + article {
   header:has(a[href^="../../#"]) nav a:last-child {
     display: none;
   }
+}
+
+.download + .download {
+  margin-top: 12px;
+}
+.story h2[id] {
+  scroll-margin-top: 24px;
 }
