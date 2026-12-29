@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <title>Open Games Lab</title>
+  <path fill="#093bff" d="M2 1h12v1h1v1h1v10h-1v1h-1v1H2v-1H1v-1H0V3h1V2h1Z"/>
+  <path fill="#05072c" d="M3 3h10v1h1v8h-1v1H3v-1H2V4h1Z"/>
+  <path fill="#00efda" d="M4 5h3v4H4zM9 5h3v4H9zM5 10h1v1h4v-1h1v1h-1v1H6v-1H5z"/>
+  <path fill="white" d="M4 5h1v1H4zM9 5h1v1H9z"/>
+</svg>
