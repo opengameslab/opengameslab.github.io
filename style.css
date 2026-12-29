@@ -289,3 +289,46 @@ form {
 .brand strong {
   font-weight: inherit;
 }
+article + article {
+  margin-top: 42px;
+}
+.info h1 {
+  font-size: clamp(44px, 5vw, 64px);
+  margin: 18px 0 12px;
+}
+.info small {
+  font-size: 14px;
+  color: #535d74;
+}
+.story {
+  max-width: 720px;
+  margin: 60px auto 0;
+}
+.story h2 {
+  font-size: clamp(27px, 4vw, 36px);
+  margin-top: 36px;
+}
+.story p,
+.story ol {
+  margin: 0 0 20px;
+}
+.story ol {
+  color: #4b546b;
+  font-size: 18px;
+  line-height: 1.6;
+  padding-left: 1.4em;
+}
+.story li {
+  margin-bottom: 10px;
+}
+.story a {
+  display: inline;
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 440px) {
+  header:has(a[href="../../#openic2"]) nav a:last-child {
+    display: none;
+  }
+}
